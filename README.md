@@ -44,7 +44,8 @@ Power BI Desktop · Power Query · DAX · Data Modeling · Microsoft Excel
 | [Problem Statement and Business Questions](PROBLEM_STATEMENT.md) | What the report needs to answer and why |
 | [My Work and Solution](MY_WORK.md) | How I built it and what I found |
 
-**🔗 Live dashboard:** [Open the interactive report](https://app.powerbi.com/view?r=eyJrIjoiN2QyNzhkYzQtM2ZjNS00ZTM2LTlkYmYtYzExYzdiZGQzMzg1IiwidCI6Ijk4YzlhMDgxLWUzYjktNGM2ZS05ZDJiLTVkNDcyNTE2YzBlYSIsImMiOjEwfQ%3D%3D)
+**🔗 Live dashboard:** [Open the interactive report](https://app.powerbi.com/view?r=eyJrIjoiN2QyNzhkYzQtM2ZjNS00ZTM2LTlkYmYtYzExYzdiZGQzMzg1IiwidCI6Ijk4YzlhMDgxLWUzYjktNGM2ZS05ZDJiLTVkNDcyNTE2YzBlYSIsImMiOjEwfQ%3D%3D)<br>
+<sub>Tip: use Ctrl + click (Cmd + click on Mac) to open it in a new tab.</sub>
 
 ## Author
 
