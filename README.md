@@ -1,53 +1,53 @@
-# E-commerce-Descriptive-Sales-Analysis-Power-BI-Project
+# E-commerce Descriptive Sales Analysis
 
-Project Online Link: https://app.powerbi.com/view?r=eyJrIjoiOWRhOGI5NTYtN2YxYy00NzdlLTk3NTctZDEwNTMzNDM5Mjg4IiwidCI6Ijk4YzlhMDgxLWUzYjktNGM2ZS05ZDJiLTVkNDcyNTE2YzBlYSIsImMiOjEwfQ%3D%3D&pageName=91594d592d1eae8b813a
+An interactive **Power BI** report on four years of online sales: what sells, what it earns, which customers come back and where the orders come from.
 
+![Power BI](https://img.shields.io/badge/Power%20BI-Report-F2C811?logo=powerbi&logoColor=black)
+![DAX](https://img.shields.io/badge/DAX-Analytics-12239E)
+![Domain](https://img.shields.io/badge/Domain-Sales%20%26%20Customers-FF7B84)
 
-This is a descriptive analysis of E-commerce sales data of 4 years (2012-2015) in Power BI  with necessary visualizations.  The analysis report is divided into 4 different segments:
+---
 
-1.	Executive Summary: A summary based on the overall dataset
-2.	Customer Performance: Customer analysis for a single year (2012)
-3.	Sales Profile: Overall sales condition (Cost. Revenue, Profit) of the dataset
-4.	Regional Order: Order Analysis placed by customers from different region
+## About the Project
 
+An online store records every order, but raw order files do not show whether the business is growing, where profit is lost or whether customers return.
 
-Dataset Information & Project Questions/Tasks: [Link](https://drive.google.com/file/d/1satHjD5cBJapbppzV4ndcVfuYLI4CGFB/view?usp=sharing)
+This project turns those files into one report with a home page and four sections:
 
+- **Executive Summary:** orders, revenue and profit by shipping mode, customer segment, continent and product category
+- **Sales Profile:** monthly cost, revenue and profit, the effect of returns, and growth against an earlier period
+- **Customer Performance:** monthly cohorts, retention, churn and customer groups
+- **Regional Order:** order quantity by country and city, and order priority
 
-Key findings of the Analysis: After performing the necessary data preparation steps (Data Loading, transformation, Modelling), the following outcomes are found.
+This is a self-directed portfolio project built on a practice dataset.
 
-Segment  - 1 (Executive Summary):
-  -	Following important KPIs were calculated:
-      o	Total orders & total number of product Orders
-      o	Total number of customers & products recorded in the system
-      o	Total sales (cost, revenue, profit, loss) in the record
-  -	Among the 4 types of shipping modes (Standard, General, 1st Class, 2nd Class), most shipping were done in Standard mode (almost 60%)
-  -	Most customers were simple consumers (over 50%), others were corporate offices or home offices
-  -	Almost $1 million dollars of profit was earned via orders placed from Europe & North America. 
+## At a Glance
 
-Segment  - 2 (Customer Performance):
-  -	Following important KPIs were calculated:
-      o	Total number of active customers & new customers in 2012
-      o	Cohort performance of the customers
-      o	Total retained customer & retention rate in 2012
-      o	Total churned customer & churn rate in 2012
-      o	Number of recovered customers in different months for 2012
-  -	New customer arrival was highest in earlier months (January - March) in 2012 compared to the later months; and cohort performance followed the same pattern
-  -	Retention rate was higher (around 50%-60%), and churn rate was lower (around 30% - 50%) in the later months since the first transaction month (January) in 2012.
-  -	At the second half of 2012, number of retained & recover customer became almost 4 times higher compared to the first half.
+| | |
+|---|---|
+| **Orders analysed** | 25,759 |
+| **Revenue analysed** | $12.64M |
+| **Profit** | $1.47M (11.6% net margin) |
+| **Products** | 3,788 in 17 categories |
+| **Reach** | 164 countries, 3,650 cities |
+| **Period** | January 2012 – December 2015 |
+| **Report pages** | Home + 10, with 5 tooltip pages |
 
-Segment  - 3 (Sales Profile):
-  -	Following important KPIs were calculated:
-      o	Amount of sales (cost, revenue, and profit) in different period
-      o	Amount of return sales (return cost, return revenue, and return profit) back to the company in different period
-      o	Profit Margin % for different periods
-  -	For each KPI (cost, revenue, profit), the comparison between current period amount and previous period amount (last month/last 3 months/ last  6 months/ last year) was done.
-  -	Each page of this segment is filterable based on individual product names, so stakeholders can easily observe the sales condition for each product.
+## Tools Used
 
-Segment  - 4 (Regional Order):
+Power BI Desktop · Power Query · DAX · Data Modeling · Microsoft Excel
 
-  -	In overall record, Orders were placed by customers from 6 different continents, 164 different countries, and 3,650 different cities around the world.
-  -	A map visual was built, to show the number of order quantities and amount of earned revenue, from different countries, states, and cities.
+## Read More
 
+| Document | What it covers |
+|---|---|
+| [Problem Statement and Business Questions](PROBLEM_STATEMENT.md) | What the report needs to answer and why |
+| [My Work and Solution](MY_WORK.md) | How I built it and what I found |
 
+**🔗 Live dashboard:** [Open the interactive report](https://app.powerbi.com/view?r=eyJrIjoiN2QyNzhkYzQtM2ZjNS00ZTM2LTlkYmYtYzExYzdiZGQzMzg1IiwidCI6Ijk4YzlhMDgxLWUzYjktNGM2ZS05ZDJiLTVkNDcyNTE2YzBlYSIsImMiOjEwfQ%3D%3D)
 
+## Author
+
+**Noor Ahmad Sarker**: Analytics Engineer · Microsoft Certified Data Analyst (PL-300)
+
+[LinkedIn](https://www.linkedin.com/in/noor-ahmad-sarker-7404521a0/) · [Portfolio](https://noorahmadsarker.github.io) · rayhan.ruet1559@gmail.com
